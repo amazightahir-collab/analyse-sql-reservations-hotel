@@ -75,7 +75,7 @@ python graphiques.py   # régénère les graphiques dans images/
 
 ## Structure du dépôt
 ```
-├── data/hotels.csv          # données brutes (CC BY 4.0)
+├── data/hotels.csv.gz       # données brutes compressées (CC BY 4.0)
 ├── sql/                     # 00 à 06 : une requête par question
 ├── resultats/               # sorties CSV de chaque requête
 ├── images/                  # graphiques du README
