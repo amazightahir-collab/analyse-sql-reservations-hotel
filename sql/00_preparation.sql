@@ -2,7 +2,7 @@
 -- Le CSV contient des valeurs manquantes écrites "NA" ou "NULL" : on les déclare comme NULL.
 CREATE OR REPLACE TABLE reservations_brutes AS
 SELECT *
-FROM read_csv('data/hotels.csv', header = true, nullstr = ['NA', 'NULL'], sample_size = -1);
+FROM read_csv('data/hotels.csv.gz', header = true, nullstr = ['NA', 'NULL'], sample_size = -1);
 
 -- Table de travail : une ligne par réservation, avec les champs dérivés utiles à l'analyse
 CREATE OR REPLACE TABLE reservations AS
