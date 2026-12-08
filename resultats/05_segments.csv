@@ -1,0 +1,8 @@
+segment,reservations,part_reservations_pct,taux_annulation_pct,prix_moyen_nuit,part_ca_pct
+Online TA,56129,47.3,36.9,114.9,52.7
+Offline TA/TO,24048,20.3,34.5,84.3,21.8
+Direct,12449,10.5,15.5,115.5,15.8
+Groups,19758,16.7,61.2,77.6,7.2
+Corporate,5231,4.4,18.9,68.1,2.2
+Aviation,231,0.2,22.1,102.2,0.3
+Complementary,715,0.6,12.2,3.2,0.0

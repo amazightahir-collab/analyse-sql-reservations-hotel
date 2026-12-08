@@ -1,0 +1,5 @@
+hotel,profil,reservations,taux_annulation_pct,prix_moyen_nuit,demandes_speciales_moy
+City Hotel,Client fidèle,1832,23.9,70.4,0.65
+City Hotel,Nouveau client,77066,42.3,107.8,0.54
+Resort Hotel,Client fidèle,1666,6.7,68.6,0.64
+Resort Hotel,Nouveau client,37999,28.9,93.4,0.62

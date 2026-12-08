@@ -1,0 +1,6 @@
+tranche_delai,reservations,annulation_city_pct,annulation_resort_pct
+1. 0-7 j,19246,12.3,6.6
+2. 8-30 j,18848,31.0,22.1
+3. 31-90 j,29436,40.0,32.7
+4. 91-180 j,26384,48.0,37.6
+5. > 180 j,24649,64.1,41.7

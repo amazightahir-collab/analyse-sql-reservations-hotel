@@ -1,0 +1,6 @@
+type_acompte,canal,reservations,taux_annulation_pct
+Non Refund,TA/TO,13650,99.6
+Non Refund,Corporate,538,94.4
+No Deposit,TA/TO,83624,31.7
+No Deposit,Corporate,6042,15.8
+No Deposit,Direct,13954,15.4
